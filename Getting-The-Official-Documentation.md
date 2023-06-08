@@ -1,5 +1,3 @@
-## Official Documentation
-
 If the [[.fec-File-Format]] page isn't adequate, you will want to get the FEC's official documentation. As of this writing, you can download it directly from the FEC's AWS bucket:
 
 - [electronic filing official documentation](https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/eFilingFormats.zip)
