@@ -1,1 +1,1 @@
-Welcome to the feco3 wiki!
+See the sidebar for the Table of Contents
