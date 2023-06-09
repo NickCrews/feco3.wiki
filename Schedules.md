@@ -15,3 +15,21 @@ All loans, endorsements and loan guarantees the committee receives or makes.
 ## Schedule D - Debts
 
 Shows debts and obligations owed to or by the committee that are required to be disclosed.
+
+## Schedule E - Independent Expenditures
+
+## Schedule F - 
+
+Itemized Coordinated Expenditures Made by Political Party Committees or Designated agent(s) on Behalf of Candidates for Federal Office
+
+## Schedule H1  -
+
+Method of Allocation for Shared Federal and Non-Federal Administrative Expenses and Generic Voter Drive Costs
+
+## Schedule H2 - Allocation Ratios
+
+## Schedule H3 - TRANSFERS FROM NON-FEDERAL ACCOUNTS
+
+## Schedule H4 - JOINT FEDERAL/NON-FED ACTIVITY
+
+## Schedule I
