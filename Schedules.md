@@ -1,5 +1,7 @@
 The "schedule" of a [[itemization record|.fec-File-Format]] is the category of that record.
 
+See [[the official docs for more|Getting-The-Official-Documentation]].
+
 ## Schedule A - Income
 
 Details on each itemized source of income. eg one per contribution
