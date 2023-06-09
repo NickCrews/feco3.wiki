@@ -1,4 +1,8 @@
-Each .fec file represents a certain form submitted to the FEC. Here are some of the possible form types (there might be more):
+Each .fec file represents a certain form submitted to the FEC.
+
+See [[the official docs for more|Getting-The-Official-Documentation]].
+
+Here are some of the possible form types (there might be more):
 
 - F1 - Statement of Organization
 - F1M - Qualification as Multicandidate Committee
